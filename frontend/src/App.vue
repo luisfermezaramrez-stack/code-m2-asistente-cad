@@ -61,7 +61,7 @@ async function salir() {
       <header class="masthead">
         <div>
           <p class="brand">M2 / ASISTENTE CAD</p>
-          <h1>De la descripción a la pieza</h1>
+          <h1>Demo · De la descripción a la pieza</h1>
           <p class="muted">Componentes metálicos auxiliares · Solicitudes en español</p>
         </div>
         <div class="masthead-acciones">
