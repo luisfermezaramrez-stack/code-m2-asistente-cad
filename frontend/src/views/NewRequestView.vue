@@ -41,7 +41,7 @@ async function submit() {
         <form novalidate @submit.prevent="submit">
           <label for="descripcion">Descripción técnica</label>
           <textarea id="descripcion" ref="input" v-model="description" maxlength="1000" :readonly="busy" :aria-invalid="!!inputError" aria-describedby="input-help input-error" placeholder="Ej.: placa de 120 × 120 mm, espesor de 6 mm y 4 agujeros de 12 mm en un círculo de 90 mm." />
-          <p id="input-help" class="help">Entre 1 y 1000 caracteres. Incluye dimensiones, unidades y material si lo conoces.</p>
+          <p id="input-help" class="help">Entre 1 y 999 caracteres. Incluye dimensiones, unidades y material si lo conoces.</p>
           <p id="input-error" class="field-error" role="alert">{{ inputError }}</p>
           <details class="settings"><summary>Opciones de espera</summary>
             <label for="timeout">Tiempo máximo de espera (segundos)</label>
